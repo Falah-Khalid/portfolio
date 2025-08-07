@@ -80,95 +80,92 @@ export default function Portfolio() {
   const skillCategories = [
     {
       title: 'Languages',
-      
+
       skills: [
         { name: 'JavaScript', level: 95, color: '#F7DF1E' },
         { name: 'TypeScript', level: 90, color: '#3178C6' },
-        { name: 'Python', level: 80, color: '#3776AB' },
-        { name: 'Java', level: 82, color: '#007396' },
-        { name: 'C#', level: 78, color: '#239120' },
+        { name: 'Python', level: 90, color: '#3776AB' },
+        { name: 'Java', level: 80, color: '#007396' },
+        { name: 'C#', level: 75, color: '#239120' },
       ]
     },
     {
       title: 'Frontend Frameworks',
-      
+
       skills: [
         { name: 'React', level: 92, color: '#61DAFB' },
         { name: 'Next.js', level: 88, color: '#000000' },
-        { name: 'Angular', level: 72, color: '#DD0031' },
+        { name: 'Angular', level: 95, color: '#DD0031' },
         { name: 'Vue.js', level: 75, color: '#4FC08D' },
       ]
     },
     {
       title: 'Backend & APIs',
-      
+
       skills: [
-        { name: 'Node.js', level: 85, color: '#339933' },
-        { name: '.NET', level: 70, color: '#512BD4' },
-        { name: 'Express.js', level: 80, color: '#000000' },
-        { name: 'REST APIs', level: 88, color: '#FF6B35' },
+        { name: 'Node.js', level: 95, color: '#339933' },
+        { name: '.NET', level: 80, color: '#512BD4' },
+        { name: 'Express.js', level: 85, color: '#000000' },
+        { name: 'REST APIs', level: 83, color: '#FF6B35' },
       ]
     },
     {
       title: 'Databases',
-      
+
       skills: [
-        { name: 'PostgreSQL', level: 78, color: '#336791' },
-        { name: 'MongoDB', level: 75, color: '#47A248' },
-        { name: 'MySQL', level: 72, color: '#4479A1' },
-        { name: 'Redis', level: 68, color: '#DC382D' },
+        { name: 'PostgreSQL', level: 85, color: '#336791' },
+        { name: 'MongoDB', level: 95, color: '#47A248' },
+        { name: 'MySQL', level: 82, color: '#4479A1' },
       ]
     },
     {
       title: 'UI Libraries',
-      
+
       skills: [
-        { name: 'Tailwind CSS', level: 90, color: '#06B6D4' },
-        { name: 'Material-UI', level: 82, color: '#0081CB' },
-        { name: 'Bootstrap', level: 85, color: '#7952B3' },
-        { name: 'Styled Components', level: 78, color: '#DB7093' },
+        { name: 'Tailwind CSS', level: 95, color: '#06B6D4' },
+        { name: 'Material-UI', level: 80, color: '#0081CB' },
+        { name: 'Bootstrap', level: 90, color: '#7952B3' },
       ]
     },
     {
       title: 'Tools & Methodologies',
-      
+
       skills: [
         { name: 'Git', level: 90, color: '#F05032' },
-        { name: 'Docker', level: 70, color: '#2496ED' },
         { name: 'Agile/Scrum', level: 85, color: '#FF6B35' },
-        { name: 'CI/CD', level: 75, color: '#326CE5' },
+        { name: 'CI/CD', level: 80, color: '#326CE5' },
       ]
     }
   ];
 
   const experiences = [
     {
-      title: 'Senior Software Engineer',
-      company: 'TechCorp Solutions',
-      period: '2023 - Present',
-      description: 'Leading full-stack development team, architecting scalable solutions, and mentoring junior developers.',
-      achievements: ['Reduced system latency by 40%', 'Led team of 5 developers', 'Implemented CI/CD pipeline']
+      title: 'Software Engineer',
+      company: 'MTBC CareCloud',
+      period: 'July 2025 - Present',
+      description: `Managed EDI projects and operations, led automation efforts, and maintained compliance with MTBC's policies`,
+      achievements: ['Ensured timely updates for clients and insurers', 'Led team of 5 developers', 'Implemented CI/CD pipeline']
     },
     {
-      title: 'Full Stack Developer',
-      company: 'InnovateTech',
-      period: '2022 - 2023',
-      description: 'Developed web applications using React and Node.js, collaborated with cross-functional teams.',
-      achievements: ['Built 3 major client projects', 'Improved code quality by 50%', 'Mentored 2 junior developers']
+      title: 'AI Coding Expert',
+      company: 'Outlier AI',
+      period: 'February 2025 - May 2025',
+      description: 'Developed coding prompts in multiple languages, evaluated AI-generated responses, and provided high-quality feedback to enhance AI accuracy, efficiency, and clarity',
+      achievements: ['Contributed to 20+ projects', 'Learned AI prompt engineering', 'Received outstanding performance reviews']      
     },
     {
-      title: 'Software Engineer Intern',
-      company: 'StartupHub',
-      period: '2021 - 2022',
-      description: 'Contributed to product development, learned industry best practices, and gained hands-on experience.',
-      achievements: ['Contributed to 5+ projects', 'Learned modern dev practices', 'Received outstanding performance review']
+      title: 'Web Developer Intern - Remote',
+      company: 'APNAWIFI LLP',
+      period: 'July 2024 - October 2024',
+      description: 'Developed a responsive WordPress website for APNAWIFI LLP using Elementor, collaborating with cross-functional teams to create a visually engaging user experience.',
+      achievements: ['Built the company website', 'Improved code quality by 60%', 'Learned WordPress and Elementor']
     },
     {
-      title: 'Junior Developer',
-      company: 'DevWorld',
-      period: '2020 - 2021',
-      description: 'Started career in web development, worked on frontend and backend technologies, and built foundational skills.',
-      achievements: ['Completed 10+ small projects', 'Mastered JavaScript fundamentals', 'Collaborated in agile teams']
+      title: 'Web Programmer Intern',
+      company: 'NaqCoDE Technologies',
+      period: 'July 2024 - August 2024',
+      description: 'Refined frontend skills using Next.js and React to build user-friendly web solutions. Leveraged Python with pandas, Numpy, and Matplotlib for data analysis and visualization tasks.',
+      achievements: ['Gained proficiency in data visualization', 'Mastered Reacta and Next.js fundamentals', 'Collaborated in agile teams']
     },
   ];
 
@@ -249,8 +246,8 @@ export default function Portfolio() {
                   key={item.id}
                   onClick={() => scrollToSection(item.id)}
                   className={`px-3 py-2 rounded-md text-sm font-medium transition-all duration-300 ${activeSection === item.id
-                      ? 'text-purple-400 bg-purple-500/10'
-                      : 'text-gray-300 hover:text-purple-400 hover:bg-purple-500/5'
+                    ? 'text-purple-400 bg-purple-500/10'
+                    : 'text-gray-300 hover:text-purple-400 hover:bg-purple-500/5'
                     }`}
                   whileHover={{ scale: 1.05 }}
                   whileTap={{ scale: 0.95 }}
@@ -294,9 +291,7 @@ export default function Portfolio() {
               transition={{ delay: 1, duration: 0.8 }}
               className="text-lg text-gray-400 mb-12 max-w-2xl mx-auto"
             >
-              Software engineer with a strong full-stack background, building modern web applications using .NET, Angular, React, and Node.js.
-              Graduated from NUST, with added interest in machine learning and intelligent systems.
-              I love creating clean, user-focused solutions that blend performance with great design.
+              Creating clean, user-focused solutions that blend performance with great design.
             </motion.p>
             <motion.div
               initial={{ opacity: 0, y: 20 }}
@@ -355,9 +350,9 @@ export default function Portfolio() {
               <div className="relative">
                 <div className="w-80 h-80 mx-auto bg-gradient-to-br from-purple-500/20 to-cyan-500/20 rounded-full flex items-center justify-center">
                   <div className="w-60 h-60 bg-gradient-to-br from-purple-600 to-cyan-600 rounded-full flex items-center justify-center overflow-hidden">
-                    <img 
-                      src="/your-image.jpg" 
-                      alt="Falah Khalid" 
+                    <img
+                      src="/your-image.jpg"
+                      alt="Falah Khalid"
                       className="w-full h-full object-cover"
                     />
                   </div>
@@ -373,8 +368,7 @@ export default function Portfolio() {
             >
               <h3 className="text-2xl font-bold text-purple-400">Software Engineer</h3>
               <p className="text-gray-300 text-lg leading-relaxed">
-                I'm a passionate software engineer with a Bachelor's degree in Software Engineering from NUST (National University of Sciences and Technology).
-                I specialize in full-stack development with expertise in modern web technologies.
+                Graduated from NUST, with a strong full-stack background, building modern web applications using .NET, Angular, React, and Node.js, with added interest in machine learning and intelligent systems.
               </p>
               <p className="text-gray-300 text-lg leading-relaxed">
                 My journey in software development has been driven by curiosity and a desire to create meaningful solutions.
@@ -471,11 +465,10 @@ export default function Portfolio() {
                 <button
                   key={index}
                   onClick={() => goToProject(index)}
-                  className={`w-3 h-3 rounded-full transition-all duration-300 ${
-                    index === currentProject
+                  className={`w-3 h-3 rounded-full transition-all duration-300 ${index === currentProject
                       ? 'bg-purple-500 w-8 shadow-lg shadow-purple-500/50'
                       : 'bg-gray-600 hover:bg-gray-500'
-                  }`}
+                    }`}
                 />
               ))}
             </div>
@@ -493,7 +486,7 @@ export default function Portfolio() {
                       ${i === 2 ? 'translate-x-1 translate-y-1' : ''}
                       ${i === 3 ? 'translate-x-0.5 translate-y-0.5' : ''}
                     `}
-                    style={{ 
+                    style={{
                       zIndex: 10 - i,
                       rotateX: `${i * 1.5}deg`,
                       transformStyle: 'preserve-3d'
@@ -528,26 +521,26 @@ export default function Portfolio() {
               <AnimatePresence mode="wait">
                 <motion.div
                   key={currentProject}
-                  initial={{ 
-                    y: '100%', 
+                  initial={{
+                    y: '100%',
                     opacity: 0,
                     rotateX: 45,
                     scale: 0.9
                   }}
-                  animate={{ 
-                    y: 0, 
+                  animate={{
+                    y: 0,
                     opacity: 1,
                     rotateX: 0,
                     scale: 1
                   }}
-                  exit={{ 
-                    y: '-100%', 
+                  exit={{
+                    y: '-100%',
                     opacity: 0,
                     rotateX: -45,
                     scale: 0.9
                   }}
-                  transition={{ 
-                    duration: 0.8, 
+                  transition={{
+                    duration: 0.8,
                     ease: [0.4, 0.0, 0.2, 1],
                     type: "tween"
                   }}
@@ -555,14 +548,14 @@ export default function Portfolio() {
                   style={{ zIndex: 20 }}
                 >
                   {/* Project Content */}
-                  <motion.div 
+                  <motion.div
                     className="h-full flex flex-col md:flex-row"
                     initial={{ opacity: 0, y: 50 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ delay: 0.3, duration: 0.6 }}
                   >
                     {/* Top - Image (Mobile) / Left - Image (Desktop) */}
-                    <motion.div 
+                    <motion.div
                       className="w-full h-48 sm:h-56 md:w-1/2 md:h-full relative overflow-hidden shrink-0"
                       initial={{ clipPath: 'polygon(0 100%, 100% 100%, 100% 100%, 0 100%)' }}
                       animate={{ clipPath: 'polygon(0 0%, 100% 0%, 100% 100%, 0 100%)' }}
@@ -575,27 +568,26 @@ export default function Portfolio() {
                         className="w-full h-full object-cover"
                       />
                       <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent" />
-                      
+
                       {/* Project Status Badge */}
-                      <motion.div 
+                      <motion.div
                         className="absolute top-2 left-2 sm:top-4 sm:left-4"
                         initial={{ scale: 0, rotate: -90 }}
                         animate={{ scale: 1, rotate: 0 }}
                         transition={{ delay: 0.6, type: "spring", stiffness: 200 }}
                       >
-                        <Badge 
-                          className={`text-xs sm:text-sm ${
-                            projects[currentProject].status === 'Completed' 
-                              ? 'bg-green-500/20 text-green-400 border-green-500/50' 
+                        <Badge
+                          className={`text-xs sm:text-sm ${projects[currentProject].status === 'Completed'
+                              ? 'bg-green-500/20 text-green-400 border-green-500/50'
                               : 'bg-yellow-500/20 text-yellow-400 border-yellow-500/50'
-                          }`}
+                            }`}
                         >
                           {projects[currentProject].status}
                         </Badge>
                       </motion.div>
 
                       {/* Category Badge */}
-                      <motion.div 
+                      <motion.div
                         className="absolute top-2 right-2 sm:top-4 sm:right-4"
                         initial={{ scale: 0, rotate: 90 }}
                         animate={{ scale: 1, rotate: 0 }}
@@ -608,7 +600,7 @@ export default function Portfolio() {
                     </motion.div>
 
                     {/* Bottom - Content (Mobile) / Right - Content (Desktop) */}
-                    <motion.div 
+                    <motion.div
                       className="flex-1 w-full md:w-1/2 p-4 sm:p-6 md:p-8 flex flex-col justify-between min-h-0"
                       initial={{ opacity: 0, x: 0, y: 20 }}
                       animate={{ opacity: 1, x: 0, y: 0 }}
@@ -628,7 +620,7 @@ export default function Portfolio() {
 
                         <p className="text-gray-300 text-sm sm:text-base md:text-lg leading-relaxed mb-4 sm:mb-6 overflow-hidden">
                           <span className="block sm:hidden">
-                            {projects[currentProject].description.length > 120 
+                            {projects[currentProject].description.length > 120
                               ? projects[currentProject].description.substring(0, 120) + '...'
                               : projects[currentProject].description
                             }
@@ -643,9 +635,9 @@ export default function Portfolio() {
                           <h4 className="text-purple-400 font-semibold mb-2 sm:mb-3 text-sm sm:text-base">Technologies Used</h4>
                           <div className="flex flex-wrap gap-1 sm:gap-2">
                             {projects[currentProject].tech.map((tech, index) => (
-                              <Badge 
-                                key={index} 
-                                variant="secondary" 
+                              <Badge
+                                key={index}
+                                variant="secondary"
                                 className="bg-cyan-500/20 text-cyan-400 border-cyan-500/30 hover:bg-cyan-500/30 transition-colors duration-300 text-xs sm:text-sm px-2 py-1"
                               >
                                 {tech}
@@ -685,7 +677,7 @@ export default function Portfolio() {
               >
                 <ChevronLeft className="h-4 w-4 sm:h-6 sm:w-6" />
               </button>
-              
+
               <button
                 onClick={nextProject}
                 className="absolute right-2 sm:right-4 top-1/2 transform -translate-y-1/2 w-10 h-10 sm:w-12 sm:h-12 bg-purple-600/20 hover:bg-purple-600/40 border border-purple-500/50 rounded-full flex items-center justify-center text-white transition-all duration-300 hover:scale-110 backdrop-blur-sm z-30"
@@ -735,7 +727,7 @@ export default function Portfolio() {
                   </h3>
                   <div className="w-16 h-0.5 bg-gradient-to-r from-purple-500/50 to-cyan-500/50 mx-auto"></div>
                 </div>
-                
+
                 <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
                   {category.skills.map((skill, skillIndex) => (
                     <motion.div
@@ -763,7 +755,7 @@ export default function Portfolio() {
                             />
                           </div>
                           <div className="flex justify-center">
-                            <div 
+                            <div
                               className="w-2.5 h-2.5 sm:w-3 sm:h-3 rounded-full"
                               style={{ backgroundColor: skill.color }}
                             />
@@ -811,66 +803,66 @@ export default function Portfolio() {
                 </CardHeader>
                 <CardContent className="space-y-6 pb-8">
                   {/* Email */}
-                  <div 
+                  <div
                     className="flex items-center space-x-4 p-6 bg-gray-700/30 rounded-xl hover:bg-gradient-to-r hover:from-red-500/20 hover:to-pink-500/20 hover:border-red-400/50 border border-gray-600/30 transition-all duration-300 cursor-pointer group transform hover:scale-[1.02] hover:-translate-y-1"
-                    onClick={() => window.open('mailto:falah.khalid@example.com', '_blank')}
+                    onClick={() => window.open('mailto:falehkhalid10@gmail.com', '_blank')}
                     role="button"
                     tabIndex={0}
                     onKeyDown={(e) => {
                       if (e.key === 'Enter' || e.key === ' ') {
-                        window.open('mailto:falah.khalid@example.com', '_blank');
+                        window.open('mailto:falehkhalid10@gmail.com', '_blank');
                       }
                     }}
                   >
                     <div className="flex-shrink-0">
                       <div className="w-14 h-14 bg-red-500/20 rounded-xl flex items-center justify-center group-hover:bg-red-500/30 transition-all duration-300">
                         <svg className="h-7 w-7 text-red-400 group-hover:text-red-300 transition-colors duration-300" viewBox="0 0 24 24" fill="currentColor">
-                          <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+                          <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
                         </svg>
                       </div>
                     </div>
                     <div className="flex-grow">
                       <p className="text-white font-semibold text-lg group-hover:text-red-200 transition-colors duration-300">Email</p>
-                      <p className="text-gray-300 group-hover:text-gray-200 transition-colors duration-300">falah.khalid@example.com</p>
+                      <p className="text-gray-300 group-hover:text-gray-200 transition-colors duration-300">falehkhalid10@gmail.com</p>
                     </div>
                     <ExternalLink className="h-5 w-5 text-gray-400 group-hover:text-red-300 transition-all duration-300 group-hover:translate-x-1" />
                   </div>
 
                   {/* Phone/WhatsApp */}
-                  <div 
+                  <div
                     className="flex items-center space-x-4 p-6 bg-gray-700/30 rounded-xl hover:bg-gradient-to-r hover:from-green-500/20 hover:to-emerald-500/20 hover:border-green-400/50 border border-gray-600/30 transition-all duration-300 cursor-pointer group transform hover:scale-[1.02] hover:-translate-y-1"
-                    onClick={() => window.open('https://wa.me/923001234567', '_blank')}
+                    onClick={() => window.open('https://wa.me/923331571169', '_blank')}
                     role="button"
                     tabIndex={0}
                     onKeyDown={(e) => {
                       if (e.key === 'Enter' || e.key === ' ') {
-                        window.open('https://wa.me/923001234567', '_blank');
+                        window.open('https://wa.me/923331571169', '_blank');
                       }
                     }}
                   >
                     <div className="flex-shrink-0">
                       <div className="w-14 h-14 bg-green-500/20 rounded-xl flex items-center justify-center group-hover:bg-green-500/30 transition-all duration-300">
                         <svg className="h-7 w-7 text-green-400 group-hover:text-green-300 transition-colors duration-300" viewBox="0 0 24 24" fill="currentColor">
-                          <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.893 3.488"/>
+                          <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.893 3.488" />
                         </svg>
                       </div>
                     </div>
                     <div className="flex-grow">
                       <p className="text-white font-semibold text-lg group-hover:text-green-200 transition-colors duration-300">WhatsApp</p>
-                      <p className="text-gray-300 group-hover:text-gray-200 transition-colors duration-300">+92 300 1234567</p>
+                      <p className="text-gray-300 group-hover:text-gray-200 transition-colors duration-300">+92 333 1571169</p>
                     </div>
                     <ExternalLink className="h-5 w-5 text-gray-400 group-hover:text-green-300 transition-all duration-300 group-hover:translate-x-1" />
                   </div>
 
                   {/* Phone */}
-                  <div 
+                  <div
                     className="flex items-center space-x-4 p-6 bg-gray-700/30 rounded-xl hover:bg-gradient-to-r hover:from-blue-500/20 hover:to-cyan-500/20 hover:border-blue-400/50 border border-gray-600/30 transition-all duration-300 cursor-pointer group transform hover:scale-[1.02] hover:-translate-y-1"
-                    onClick={() => window.open('tel:+923001234567', '_blank')}
+                    onClick={() => window.open('tel:+93331571169', '_blank')}
                     role="button"
                     tabIndex={0}
                     onKeyDown={(e) => {
                       if (e.key === 'Enter' || e.key === ' ') {
-                        window.open('tel:+923001234567', '_blank');
+                        window.open('tel:+93331571169', '_blank');
                       }
                     }}
                   >
@@ -881,13 +873,13 @@ export default function Portfolio() {
                     </div>
                     <div className="flex-grow">
                       <p className="text-white font-semibold text-lg group-hover:text-blue-200 transition-colors duration-300">Phone</p>
-                      <p className="text-gray-300 group-hover:text-gray-200 transition-colors duration-300">+92 300 1234567</p>
+                      <p className="text-gray-300 group-hover:text-gray-200 transition-colors duration-300">+92 333 1571169</p>
                     </div>
                     <ExternalLink className="h-5 w-5 text-gray-400 group-hover:text-blue-300 transition-all duration-300 group-hover:translate-x-1" />
                   </div>
 
                   {/* Location */}
-                  <div 
+                  <div
                     className="flex items-center space-x-4 p-6 bg-gray-700/30 rounded-xl hover:bg-gradient-to-r hover:from-red-500/20 hover:to-orange-500/20 hover:border-red-400/50 border border-gray-600/30 transition-all duration-300 group transform hover:scale-[1.02] hover:-translate-y-1"
                   >
                     <div className="flex-shrink-0">
@@ -906,43 +898,32 @@ export default function Portfolio() {
                     <h3 className="text-xl font-semibold text-purple-400 mb-6 text-center">Connect on Social Media</h3>
                     <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
                       <div className="transform hover:scale-105 hover:-translate-y-1 transition-all duration-300">
-                        <Button 
-                          variant="outline" 
+                        <Button
+                          variant="outline"
                           className="w-full h-14 border-purple-500/50 hover:bg-gradient-to-r hover:from-purple-500/30 hover:to-violet-500/30 hover:border-purple-400 hover:text-white hover:shadow-lg hover:shadow-purple-500/25 transition-all duration-300 group"
-                          onClick={() => window.open('https://github.com/falahkhalid', '_blank')}
+                          onClick={() => window.open('https://github.com/Falahk10', '_blank')}
                         >
                           <Github className="h-5 w-5 mr-2 group-hover:scale-110 transition-transform duration-300" />
                           <span className="font-semibold">GitHub</span>
                         </Button>
                       </div>
-                      
+
                       <div className="transform hover:scale-105 hover:-translate-y-1 transition-all duration-300">
-                        <Button 
-                          variant="outline" 
+                        <Button
+                          variant="outline"
                           className="w-full h-14 border-cyan-500/50 hover:bg-gradient-to-r hover:from-cyan-500/30 hover:to-blue-500/30 hover:border-cyan-400 hover:text-white hover:shadow-lg hover:shadow-cyan-500/25 transition-all duration-300 group"
-                          onClick={() => window.open('https://linkedin.com/in/falahkhalid', '_blank')}
+                          onClick={() => window.open('https://linkedin.com/in/falah-khalid-5556b4238', '_blank')}
                         >
                           <Linkedin className="h-5 w-5 mr-2 group-hover:scale-110 transition-transform duration-300" />
                           <span className="font-semibold">LinkedIn</span>
                         </Button>
                       </div>
-                      
+
                       <div className="transform hover:scale-105 hover:-translate-y-1 transition-all duration-300">
-                        <Button 
-                          variant="outline" 
-                          className="w-full h-14 border-green-500/50 hover:bg-gradient-to-r hover:from-green-500/30 hover:to-emerald-500/30 hover:border-green-400 hover:text-white hover:shadow-lg hover:shadow-green-500/25 transition-all duration-300 group"
-                          onClick={() => window.open('https://www.upwork.com/freelancers/falahkhalid', '_blank')}
-                        >
-                          <Briefcase className="h-5 w-5 mr-2 group-hover:scale-110 transition-transform duration-300" />
-                          <span className="font-semibold">Upwork</span>
-                        </Button>
-                      </div>
-                      
-                      <div className="transform hover:scale-105 hover:-translate-y-1 transition-all duration-300">
-                        <Button 
-                          variant="outline" 
+                        <Button
+                          variant="outline"
                           className="w-full h-14 border-orange-500/50 hover:bg-gradient-to-r hover:from-orange-500/30 hover:to-red-500/30 hover:border-orange-400 hover:text-white hover:shadow-lg hover:shadow-orange-500/25 transition-all duration-300 group"
-                          onClick={() => window.open('mailto:falah.khalid@example.com', '_blank')}
+                          onClick={() => window.open('mailto:falehkhalid10@gmail.com', '_blank')}
                         >
                           <Mail className="h-5 w-5 mr-2 group-hover:scale-110 transition-transform duration-300" />
                           <span className="font-semibold">Email</span>
